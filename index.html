@@ -169,7 +169,7 @@ h1{display:flex;margin-top:5px}
   <canvas class="stars" id="stars" aria-hidden="true"></canvas>
   <div class="topbar">
     <div class="dial" aria-hidden="true"><i class="sun"></i><i class="moon"></i></div>
-    <div class="eyebrow" id="eyebrow">Ṭālib al-ʿIlm</div>
+    <div class="eyebrow" id="eyebrow">Talib al-ʿIlm</div>
     <h1><button class="logo" id="logo" type="button" aria-label="Miqāt" onclick="gild()" style="aspect-ratio:1288/684;height:46px;--w:1388px"><svg class="lg-line" viewBox="0 0 1288 684" aria-hidden="true"><path style="--k:0" d="M610.5 549.5Q621 560 638 560H1188Q1288 560 1288 470Q1288 445 1274.5 424.5Q1261 404 1238.5 392Q1216 380 1188 380Q1161 380 1138 392Q1115 404 1101.5 424.5Q1088 445 1088 470Q1088 475 1088.5 480.5Q1089 486 1090 490H1088Q1072 490 1060 478Q1048 466 1048 450V330L968 350V490H926V353Q926 324 912 301Q898 278 875 264Q852 250 823 250Q795 250 771 264Q747 278 733 301Q719 324 719 353Q719 374 729 393Q739 412 753 426L815 490H690Q680 490 680 480V0L600 20V520Q600 539 610.5 549.5ZM746 195 763 205 810 126 793 116 746 195ZM792 195 809 205 856 126 839 116 792 195ZM846 346V407L806 366Q802 362 799.5 357Q797 352 797 346Q797 335 803 327.5Q809 320 820 320Q831 320 838.5 327.5Q846 335 846 346ZM1202 484Q1196 490 1188 490Q1180 490 1174 484Q1168 478 1168 470Q1168 462 1174 456Q1180 450 1188 450Q1196 450 1202 456Q1208 462 1208 470Q1208 478 1202 484Z"/><path style="--k:1" d="M1025 674 1042 684 1089 605 1072 595 1025 674Z"/><path style="--k:2" d="M979 674 996 684 1043 605 1026 595 979 674Z"/><path style="--k:3" d="M52 470 0 560H539Q544 560 552 558.5Q560 557 560 549V330L480 350V490H100Q67 490 52 470Z"/><path style="--k:4" d="M271 350 288 360 335 281 318 271 271 350Z"/><path style="--k:5" d="M225 350 242 360 289 281 272 271 225 350Z"/></svg><svg class="lg-gold" viewBox="0 0 1288 684" aria-hidden="true"><defs><linearGradient id="foil" x1="0" y1="0" x2="1" y2=".35"><stop stop-color="#d09c42"/><stop offset=".18" stop-color="#f6dc98"/><stop offset=".36" stop-color="#ddb25c"/><stop offset=".55" stop-color="#fdeec0"/><stop offset=".74" stop-color="#d3a349"/><stop offset="1" stop-color="#f2d38a"/></linearGradient><linearGradient id="shine"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fffdf2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="cut"><use href="#ttl"/></clipPath></defs><path id="ttl" d="M610.5 549.5Q621 560 638 560H1188Q1288 560 1288 470Q1288 445 1274.5 424.5Q1261 404 1238.5 392Q1216 380 1188 380Q1161 380 1138 392Q1115 404 1101.5 424.5Q1088 445 1088 470Q1088 475 1088.5 480.5Q1089 486 1090 490H1088Q1072 490 1060 478Q1048 466 1048 450V330L968 350V490H926V353Q926 324 912 301Q898 278 875 264Q852 250 823 250Q795 250 771 264Q747 278 733 301Q719 324 719 353Q719 374 729 393Q739 412 753 426L815 490H690Q680 490 680 480V0L600 20V520Q600 539 610.5 549.5ZM52 470 0 560H539Q544 560 552 558.5Q560 557 560 549V330L480 350V490H100Q67 490 52 470ZM846 346V407L806 366Q802 362 799.5 357Q797 352 797 346Q797 335 803 327.5Q809 320 820 320Q831 320 838.5 327.5Q846 335 846 346ZM979 674 996 684 1043 605 1026 595 979 674ZM1025 674 1042 684 1089 605 1072 595 1025 674ZM225 350 242 360 289 281 272 271 225 350ZM271 350 288 360 335 281 318 271 271 350ZM746 195 763 205 810 126 793 116 746 195ZM792 195 809 205 856 126 839 116 792 195ZM1202 484Q1196 490 1188 490Q1180 490 1174 484Q1168 478 1168 470Q1168 462 1174 456Q1180 450 1188 450Q1196 450 1202 456Q1208 462 1208 470Q1208 478 1202 484Z"/></svg><svg class="lg-shine" viewBox="0 0 1288 684" aria-hidden="true"><g clip-path="url(#cut)"><rect width="700" height="684"/></g></svg></button></h1>
     <button class="menuBtn" id="menuBtn" aria-label="Menu" aria-haspopup="true" aria-expanded="false" aria-controls="menu">
       <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="1.9"/><circle cx="12" cy="12" r="1.9"/><circle cx="12" cy="19" r="1.9"/></svg>
@@ -205,16 +205,16 @@ const PERIODS=[
   {key:"asrMaghrib", accent:"#f5b86c",sun:510,bar:"#8a5c33"}
 ];
 const I18N={
-  en:{eyebrow:"Ṭālib al-ʿIlm",addTask:"Add a task",language:"Language",export:"Export",import:"Import",doneMsg:"Every task complete",
+  en:{eyebrow:"Talib al-ʿIlm",addTask:"Add a task",language:"Language",export:"Export",import:"Import",doneMsg:"Every task complete",
       empty:"No tasks yet — add the first below.",swipe:"Swipe to move between periods",
       reflect:"Do not forget to reflect on your actions and to make Istighfār / Tawbah",
       done:"Mark done",undone:"Mark not done",del:"Delete task",bad:"That file isn't a valid planner export.",menu:"Menu",sel:"Prayer periods",
       periods:["Maghrib – Isha","After Isha","Before Fajr","Fajr – Dhuhr","Dhuhr – Asr","Asr – Maghrib"]},
-  de:{eyebrow:"Ṭālib al-ʿIlm",addTask:"Aufgabe hinzufügen",language:"Sprache",export:"Exportieren",import:"Importieren",doneMsg:"Alle Aufgaben erledigt",
+  de:{eyebrow:"Talib al-ʿIlm",addTask:"Aufgabe hinzufügen",language:"Sprache",export:"Exportieren",import:"Importieren",doneMsg:"Alle Aufgaben erledigt",
       empty:"Noch keine Aufgaben — füge unten die erste hinzu.",swipe:"Wischen, um den Zeitraum zu wechseln",
       reflect:"Vergiss nicht, über deine Taten nachzudenken und Istighfār / Tawba zu machen",
       done:"Als erledigt markieren",undone:"Als offen markieren",del:"Aufgabe löschen",bad:"Diese Datei ist keine gültige Sicherung.",menu:"Menü",sel:"Gebetszeiträume",
-      periods:["Maghrib – Ischa","Nach Ischa","Vor Fajr","Fajr – Dhuhr","Dhuhr – Asr","Asr – Maghrib"]}
+      periods:["Maghrib – Isha","Nach Isha","Vor Fajr","Fajr – Dhuhr","Dhuhr – Asr","Asr – Maghrib"]}
 };
 const $=id=>document.getElementById(id);
 const LANG_STORE="talib_planner_lang";
